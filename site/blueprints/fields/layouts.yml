@@ -34,4 +34,4 @@ fieldsets:
     type: group
     fieldsets:
       - notes-grid
-      - team-structure
+      - cards

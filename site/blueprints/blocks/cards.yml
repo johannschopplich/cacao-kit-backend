@@ -1,0 +1,41 @@
+name:
+  en: Cards
+  de: Karten
+icon: dashboard
+preview: fields
+wysiwyg: true
+fields:
+  cards:
+    label:
+      en: Cards
+      de: Karten
+    type: structure
+    columns:
+      title: true
+      link: true
+    fields:
+      title:
+        label:
+          en: Title
+          de: Titel
+        type: text
+        width: 1/2
+      image:
+        label:
+          en: Image
+          de: Bild
+        type: files
+        query: page.files.template(["image", "blocks/image"])
+        uploads:
+          template: image
+        multiple: false
+        width: 1/2
+      text:
+        label: Text
+        type: text
+      link:
+        label: Link
+        type: link
+        options:
+          - page
+          - url

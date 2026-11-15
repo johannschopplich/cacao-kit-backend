@@ -3,6 +3,15 @@
 use Kirby\Cms\Block;
 use Kirby\Cms\File;
 use Kirby\Content\Field;
+use Kirby\Uuid\Uuid;
+
+$resolveImage = fn (File $image) => [
+    'url' => $image->url(),
+    'width' => $image->width(),
+    'height' => $image->height(),
+    'srcset' => $image->srcset(),
+    'alt' => $image->alt()->value()
+];
 
 return [
     // Custom resolves for `block:field`
@@ -12,35 +21,28 @@ return [
         'text:text' => function (Field $field, Block $block) {
             return $field->resolvePermalinks()->value();
         },
-        // Resolves the team structure server-side to handle image transformations
-        // and deep page links.
-        'team-structure:team' => function (Field $field, Block $block) {
-            $structure = $field->toStructure();
+        'cards:cards' => function (Field $field, Block $block) use ($resolveImage) {
+            $kirby = $block->kirby();
+            $urlParser = $kirby->option('permalinksResolver.urlParser');
 
-            return $structure->map(function ($item) {
-                $image = $item->image()->toFile();
+            return $field->toStructure()->map(function ($card) use ($kirby, $urlParser, $resolveImage) {
+                $image = $card->image()->toFile();
+                $link = $card->link()->toUrl();
+
+                if ($link !== null && Uuid::is($card->link()->value(), 'page')) {
+                    $link = $urlParser($link, $kirby);
+                }
 
                 return [
-                    'name' => $item->name()->value(),
-                    'image' => $image ? [
-                        'url' => $image->url(),
-                        'width' => $image->width(),
-                        'height' => $image->height(),
-                        'srcset' => $image->srcset(),
-                        'alt' => $image->alt()->value()
-                    ] : null,
-                    'link' => $item->link()->toPage()?->uri()
+                    'title' => $card->title()->value(),
+                    'text' => $card->text()->value(),
+                    'image' => $image ? $resolveImage($image) : null,
+                    'link' => $link
                 ];
             })->values();
         }
     ],
     'defaultResolvers' => [
-        'files' => fn(File $image) => [
-            'url' => $image->url(),
-            'width' => $image->width(),
-            'height' => $image->height(),
-            'srcset' => $image->srcset(),
-            'alt' => $image->alt()->value()
-        ]
+        'files' => $resolveImage
     ]
 ];

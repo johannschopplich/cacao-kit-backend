@@ -1,9 +1,0 @@
-Uuid: n4kPqS3QveIf2cfP
-
-----
-
-Template: image
-
-----
-
-Caption: 

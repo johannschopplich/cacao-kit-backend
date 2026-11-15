@@ -1,9 +1,0 @@
-Uuid: n4M4TXorrp4rrQxe
-
-----
-
-Template: image
-
-----
-
-Caption: 
