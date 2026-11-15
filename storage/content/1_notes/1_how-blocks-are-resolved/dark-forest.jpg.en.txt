@@ -1,9 +1,17 @@
+Caption: 
+
+----
+
+Alt: The Milky Way above a mountain range at night
+
+----
+
+Link: 
+
+----
+
 Uuid: UmLsUiC7HSEWkVwT
 
 ----
 
 Template: blocks/image
-
-----
-
-Alt: The Milky Way above a mountain range at night

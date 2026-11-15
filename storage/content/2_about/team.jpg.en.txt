@@ -1,9 +1,17 @@
+Caption: 
+
+----
+
+Alt: Three people laughing around a table with laptops
+
+----
+
+Link: 
+
+----
+
 Uuid: ZwgJalTDxWJDrOcz
 
 ----
 
 Template: image
-
-----
-
-Alt: Three people laughing around a table with laptops

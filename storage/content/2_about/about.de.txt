@@ -28,10 +28,10 @@ Social:
   platform: GitHub
   url: 'https://github.com/johannschopplich'
 -
-  platform: Kirby Forum
+  platform: 'Kirby Forum'
   url: 'https://forum.getkirby.com'
 -
-  platform: Kirby Discord
+  platform: 'Kirby Discord'
   url: 'https://chat.getkirby.com'
 
 ----

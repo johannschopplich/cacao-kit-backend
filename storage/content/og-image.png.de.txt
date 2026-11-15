@@ -1,1 +1,9 @@
+Caption: 
+
+----
+
 Alt: Cacao Kit – Best Practice Nuxt and Kirby Starter, daneben die Zeichnung eines Kakaobaums
+
+----
+
+Link: 

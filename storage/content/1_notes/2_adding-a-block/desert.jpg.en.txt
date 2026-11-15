@@ -1,9 +1,17 @@
+Caption: 
+
+----
+
+Alt: A camel caravan crossing the desert at sunset
+
+----
+
+Link: 
+
+----
+
 Uuid: 8BJcAQj4nsFZRZti
 
 ----
 
 Template: blocks/image
-
-----
-
-Alt: A camel caravan crossing the desert at sunset

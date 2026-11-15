@@ -2,11 +2,11 @@ Title: Cacao Kit
 
 ----
 
-Footer: 
+Footer: []
 
 ----
 
-Cover: - file://2dIuJyTKBm3iUOKu
+Cover: - 'file://2dIuJyTKBm3iUOKu'
 
 ----
 

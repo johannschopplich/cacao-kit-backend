@@ -6,7 +6,7 @@ Blocks: [{"content":{"text":"Page not found"},"id":"2f2c8056-e1bc-4edc-a458-cdf0
 
 ----
 
-Cover: 
+Cover: []
 
 ----
 

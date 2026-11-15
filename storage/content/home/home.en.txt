@@ -6,7 +6,7 @@ Layouts: [{"attrs":[],"columns":[{"blocks":[{"content":{"location":"kirby","imag
 
 ----
 
-Cover: 
+Cover: []
 
 ----
 

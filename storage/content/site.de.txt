@@ -2,7 +2,7 @@ Title: Cacao Kit
 
 ----
 
-Footer: 
+Footer: []
 
 ----
 

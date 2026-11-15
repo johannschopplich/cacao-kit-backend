@@ -1,9 +1,17 @@
+Caption: 
+
+----
+
+Alt: Ingredients: Nuxt × headless Kirby
+
+----
+
+Link: 
+
+----
+
 Uuid: XSC5tGTcNY8SNRfB
 
 ----
 
 Template: blocks/image
-
-----
-
-Alt: Ingredients: Nuxt × headless Kirby

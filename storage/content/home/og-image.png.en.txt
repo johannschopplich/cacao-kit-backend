@@ -1,9 +1,17 @@
+Caption: 
+
+----
+
+Alt: Cacao Kit – Best Practice Nuxt and Kirby Starter, next to a drawing of a cacao tree
+
+----
+
+Link: 
+
+----
+
 Uuid: jXWjcZtT2PZHA8x7
 
 ----
 
 Template: blocks/image
-
-----
-
-Alt: Cacao Kit – Best Practice Nuxt and Kirby Starter, next to a drawing of a cacao tree

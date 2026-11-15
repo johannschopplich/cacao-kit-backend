@@ -1,9 +1,17 @@
+Caption: 
+
+----
+
+Alt: The Kirby Panel editing a note built from blocks
+
+----
+
+Link: 
+
+----
+
 Uuid: sTeWwuKBtKp9QjpK
 
 ----
 
 Template: blocks/image
-
-----
-
-Alt: The Kirby Panel editing a note built from blocks

@@ -1,9 +1,17 @@
+Caption: 
+
+----
+
+Alt: A chair at a white desk in a bright room
+
+----
+
+Link: 
+
+----
+
 Uuid: gZoKP6dbihEQCrqm
 
 ----
 
 Template: image
-
-----
-
-Alt: A chair at a white desk in a bright room
