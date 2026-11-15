@@ -52,12 +52,12 @@ tabs:
               de: Im Netz
             type: structure
             columns:
-              platform: true
+              label: true
             fields:
-              platform:
+              label:
                 label:
-                  en: Platform
-                  de: Plattform
+                  en: Label
+                  de: Bezeichnung
                 type: text
                 width: 1/2
               url:

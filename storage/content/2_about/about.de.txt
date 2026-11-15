@@ -25,13 +25,13 @@ Phone:
 Social:
 
 -
-  platform: GitHub
+  label: GitHub
   url: 'https://github.com/johannschopplich'
 -
-  platform: 'Backend-Issues'
+  label: 'Backend-Issues'
   url: 'https://github.com/johannschopplich/cacao-kit-backend/issues'
 -
-  platform: 'Frontend-Issues'
+  label: 'Frontend-Issues'
   url: 'https://github.com/johannschopplich/cacao-kit-frontend/issues'
 
 ----
