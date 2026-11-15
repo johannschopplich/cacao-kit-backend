@@ -63,7 +63,7 @@ Requires PHP 8.2 to 8.5 and [Composer](https://getcomposer.org).
    composer start
    ```
 
-Set that URL as `KIRBY_BASE_URL` in the frontend. In a browser, every page redirects to the Panel.
+Set that URL as `NUXT_KIRBY_URL` in the frontend. In a browser, every page redirects to the Panel.
 
 [`site/config/config.php`](./site/config/config.php) reads the following variables.
 
@@ -74,7 +74,7 @@ Set that URL as `KIRBY_BASE_URL` in the frontend. In a browser, every page redir
 | `KIRBY_PANEL_SLUG`            | `panel` | Path of the Panel                                                                                 |
 | `KIRBY_CACHE`                 | `false` | Caches KQL responses                                                                              |
 | `KIRBY_MULTILANG`             | `false` | Turns on the languages in [`site/languages`](./site/languages/)                                   |
-| `KIRBY_HEADLESS_API_TOKEN`    | –       | Bearer token of the KQL endpoint, the frontend's `KIRBY_API_TOKEN`                                |
+| `KIRBY_HEADLESS_API_TOKEN`    | –       | Bearer token of the KQL endpoint, the frontend's `NUXT_KIRBY_TOKEN`                               |
 | `KIRBY_HEADLESS_FRONTEND_URL` | –       | Frontend URL the Panel's preview button opens                                                     |
 | `KIRBY_CORS_ALLOW_ORIGIN`     | `*`     | Origin allowed to send requests. Set the frontend's origin instead of the wildcard for production |
 
