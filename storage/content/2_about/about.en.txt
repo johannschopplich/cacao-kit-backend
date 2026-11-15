@@ -24,11 +24,11 @@ Social:
   platform: GitHub
   url: 'https://github.com/johannschopplich'
 -
-  platform: 'Kirby Forum'
-  url: 'https://forum.getkirby.com'
+  platform: 'Backend issues'
+  url: 'https://github.com/johannschopplich/cacao-kit-backend/issues'
 -
-  platform: 'Kirby Discord'
-  url: 'https://chat.getkirby.com'
+  platform: 'Frontend issues'
+  url: 'https://github.com/johannschopplich/cacao-kit-frontend/issues'
 
 ----
 
