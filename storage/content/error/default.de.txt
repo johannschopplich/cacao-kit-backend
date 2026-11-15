@@ -1,13 +1,9 @@
-Title: Error
+Title: Seite nicht gefunden
 
 ----
 
-Blocks: [{"content":{"text":"<p>Diese Seite kann nicht gefunden werden \ud83d\ude31<\/p>"},"id":"942dc6e3-0fda-45f5-a3f5-ee4bd35940f9","isHidden":false,"type":"text"}]
+Blocks: [{"content":{"text":"Seite nicht gefunden"},"id":"2f2c8056-e1bc-4edc-a458-cdf037084c6d","isHidden":false,"type":"intro"},{"content":{"text":"<p>Unter dieser Adresse gibt es keine Seite. Vielleicht ist sie umgezogen, oder der Link enthält einen Tippfehler.</p>"},"id":"65a340d4-b84f-4bc0-9aea-580c820ecf05","isHidden":false,"type":"text"}]
 
 ----
 
-Cover:
-
-----
-
-Description:
+Description: Die angefragte Seite gibt es nicht.

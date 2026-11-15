@@ -6,4 +6,4 @@ Template: blocks/image
 
 ----
 
-Caption: 
+Alt: The Kirby Panel editing a note built from blocks

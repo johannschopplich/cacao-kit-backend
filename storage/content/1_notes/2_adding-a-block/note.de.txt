@@ -1,0 +1,13 @@
+Title: Einen Block hinzufügen
+
+----
+
+Slug: einen-block-hinzufuegen
+
+----
+
+Blocks: [{"content":{"text":"Einen Block hinzufügen"},"id":"1955a955-aa3d-442d-892b-64d26001e531","isHidden":false,"type":"intro"},{"content":{"date":"2026-10-20 09:00:00","tags":"Blöcke, Blueprints, Vue"},"id":"06c60b1c-08c9-4210-840b-8de01392a2dd","isHidden":false,"type":"note-header"},{"content":{"text":"<p>Ein neuer Block entsteht in drei Schritten: ein Blueprint im Backend, bei Bedarf ein Resolver und eine Komponente im Frontend. Nach diesem Muster ist der Karten-Block auf der Seite „Über das Projekt“ gebaut.</p>"},"id":"0a3763c5-1438-425f-ae07-b080a4fd84a7","isHidden":false,"type":"text"},{"content":{"level":"h2","text":"Im Backend"},"id":"af9a1118-62b9-48dd-9131-0d23ebccbe74","isHidden":false,"type":"heading"},{"content":{"text":"<ol><li><p>Lege <code>site/blueprints/blocks/cards.yml</code> mit den Feldern an, die der Block braucht – hier eine Struktur aus Karten mit Titel, Bild, Text und Link. Nimm den Block dann in <code>site/blueprints/fields/layouts.yml</code> und <code>site/blueprints/fields/blocks.yml</code> auf, damit er sich im Panel einfügen lässt.</p></li><li><p>Reichen die rohen Feldwerte nicht aus, ergänze einen Resolver in <code>site/config/blocks-resolver.php</code>. <code>cards:cards</code> macht aus jeder Bild-UUID Bilddaten und aus jedem Seitenlink einen Pfad.</p></li></ol>"},"id":"57e64511-5888-4f41-a629-d89bf2fd7fcd","isHidden":false,"type":"list"},{"content":[],"id":"fdcf8975-a15d-474c-a9be-b9d7e02c8035","isHidden":false,"type":"line"},{"content":{"level":"h2","text":"Im Frontend"},"id":"dd4e09b3-2567-490e-8860-a780e4ff40d4","isHidden":false,"type":"heading"},{"content":{"text":"<p>Lege die Komponente <code>app/components/Kirby/Block/Cards.vue</code> an. Nuxt registriert sie als <code>KirbyBlockCards</code>; trag ihre Lazy-Variante unter dem Blocktyp <code>cards</code> in die Zuordnung in <code>app/components/Kirby/Blocks.vue</code> ein.</p><p>Die Komponente bekommt den Block als Prop <code>block</code>. Typisiere ihn mit <code>KirbyBlock</code> aus <code>kirby-types</code> und beschreibe den aufgelösten Inhalt, damit das Template weiß, was das Backend schickt.</p>"},"id":"df10b888-97e6-45af-acd2-9edfa858d61e","isHidden":false,"type":"text"}]
+
+----
+
+Description: Die drei Schritte hinter dem Karten-Block auf der Seite „Über das Projekt“: ein Blueprint, ein Resolver und eine Vue-Komponente.

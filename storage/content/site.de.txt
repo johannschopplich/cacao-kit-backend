@@ -6,4 +6,4 @@ Footer:
 
 ----
 
-Description: 🍫 Best practice Nuxt starter for a headless Kirby CMS
+Description: 🍫 Ein Nuxt-Starter für Headless-Kirby, in dem alles ein Block ist

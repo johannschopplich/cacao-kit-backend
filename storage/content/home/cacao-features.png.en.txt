@@ -6,4 +6,4 @@ Template: blocks/image
 
 ----
 
-Caption: 
+Alt: Ingredients: Nuxt × headless Kirby

@@ -1,0 +1,17 @@
+Title: Translating content
+
+----
+
+Blocks: [{"content":{"text":"Translating content"},"id":"d7429aa2-2cce-4c2d-9b67-c32a98c2d440","isHidden":false,"type":"intro"},{"content":{"date":"2026-11-03 09:00:00","tags":"i18n, languages, nuxt"},"id":"b164a4cc-3dfd-4020-a30f-a1d01f65e671","isHidden":false,"type":"note-header"},{"content":{"text":"<p>Cacao Kit comes in English and German. In the backend, <code>KIRBY_MULTILANG=true</code> turns on the languages defined in <code>site/languages</code>, with English as the default. Each page keeps one content file per language, and translated slugs give German URLs like <code>/de/notizen</code>.</p>"},"id":"416664a7-6a9b-42d4-9711-e4f502a87dbc","isHidden":false,"type":"text"},{"content":{"level":"h2","text":"One header per query"},"id":"7d61658b-91ab-45e0-a417-3096d350beb6","isHidden":false,"type":"heading"},{"content":{"text":"<p>Nuxt i18n prefixes every route with its language. The frontend passes that language to each KQL query through the <code>language</code> option of nuxt-kirby, which sends it as the <code>X-Language</code> header, and Kirby answers in that language. Blocks the backend resolves, like the notes grid, come back translated as well.</p>"},"id":"95638ea6-4813-4213-bb9e-0c02f64bb46e","isHidden":false,"type":"text"},{"content":{"level":"h2","text":"Switching languages"},"id":"ee361b81-e0ae-4d73-870b-c8bd636ca294","isHidden":false,"type":"heading"},{"content":{"text":"<p>The language links in the footer lead to the translated URL of the current page. To build them, the page query selects <code>i18nMeta</code>: the title and URI of the page in every language.</p><p>Site data like the navigation travels with the first page request. When you switch languages, the next page request brings it along in the new language – still one request per page.</p>"},"id":"036df762-00b5-4ae0-80b6-86ff57217e65","isHidden":false,"type":"text"},{"content":{"level":"h2","text":"Strings in the frontend"},"id":"4ef745a2-58e6-4524-ac26-6506b167e573","isHidden":false,"type":"heading"},{"content":{"text":"<p>Text that does not come from Kirby, like “Published on” above this note, lives in <code>i18n/locales</code>, one JSON file per language.</p>"},"id":"c921de83-5fd4-4979-a415-26ff5caeea96","isHidden":false,"type":"text"}]
+
+----
+
+Cover: - 'file://jhRbeiGAdkhNmQRe'
+
+----
+
+Description: How English and German content travels from Kirby to Nuxt, and what happens when you switch languages.
+
+----
+
+Uuid: SooX2CUxvaya8qNG

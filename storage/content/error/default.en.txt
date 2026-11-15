@@ -1,8 +1,16 @@
-Title: Error
+Title: Page not found
 
 ----
 
-Blocks: This page cannot be found 😱
+Blocks: [{"content":{"text":"Page not found"},"id":"2f2c8056-e1bc-4edc-a458-cdf037084c6d","isHidden":false,"type":"intro"},{"content":{"text":"<p>There is no page at this address. Maybe it moved, or the link has a typo.</p>"},"id":"65a340d4-b84f-4bc0-9aea-580c820ecf05","isHidden":false,"type":"text"}]
+
+----
+
+Cover: 
+
+----
+
+Description: The requested page does not exist.
 
 ----
 

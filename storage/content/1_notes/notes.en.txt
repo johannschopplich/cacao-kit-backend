@@ -10,7 +10,7 @@ Cover:
 
 ----
 
-Description: 
+Description: Short articles on how Cacao Kit resolves blocks, adds new ones, and handles two languages.
 
 ----
 

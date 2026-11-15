@@ -1,0 +1,17 @@
+Title: Adding a block
+
+----
+
+Blocks: [{"content":{"text":"Adding a block"},"id":"1955a955-aa3d-442d-892b-64d26001e531","isHidden":false,"type":"intro"},{"content":{"date":"2026-10-20 09:00:00","tags":"blocks, blueprints, vue"},"id":"06c60b1c-08c9-4210-840b-8de01392a2dd","isHidden":false,"type":"note-header"},{"content":{"text":"<p>A new block takes three steps: a blueprint in the backend, a resolver if needed, and a component in the frontend. The cards block on the about page was built this way.</p>"},"id":"0a3763c5-1438-425f-ae07-b080a4fd84a7","isHidden":false,"type":"text"},{"content":{"level":"h2","text":"In the backend"},"id":"af9a1118-62b9-48dd-9131-0d23ebccbe74","isHidden":false,"type":"heading"},{"content":{"text":"<ol><li><p>Create <code>site/blueprints/blocks/cards.yml</code> with the fields the block needs – here a structure of cards with title, image, text, and link. Then offer the block in <code>site/blueprints/fields/layouts.yml</code> and <code>site/blueprints/fields/blocks.yml</code>, so editors can add it in the Panel.</p></li><li><p>If the raw field values are not enough, add a resolver to <code>site/config/blocks-resolver.php</code>. <code>cards:cards</code> turns each image UUID into image data and each page link into a path.</p></li></ol>"},"id":"57e64511-5888-4f41-a629-d89bf2fd7fcd","isHidden":false,"type":"list"},{"content":[],"id":"fdcf8975-a15d-474c-a9be-b9d7e02c8035","isHidden":false,"type":"line"},{"content":{"level":"h2","text":"In the frontend"},"id":"dd4e09b3-2567-490e-8860-a780e4ff40d4","isHidden":false,"type":"heading"},{"content":{"text":"<p>Create <code>app/components/Kirby/Block/Cards.vue</code>. Nuxt registers it as <code>KirbyBlockCards</code>; add its lazy variant to the map in <code>app/components/Kirby/Blocks.vue</code>, keyed by the block type <code>cards</code>.</p><p>The component receives the block as its <code>block</code> prop. Type it with <code>KirbyBlock</code> from <code>kirby-types</code> and describe the resolved content, so the template knows what the backend sends.</p>"},"id":"df10b888-97e6-45af-acd2-9edfa858d61e","isHidden":false,"type":"text"}]
+
+----
+
+Cover: - 'file://8BJcAQj4nsFZRZti'
+
+----
+
+Description: The three steps behind the cards block on the about page: a blueprint, a resolver, and a Vue component.
+
+----
+
+Uuid: u5cRdP5t4Vn4629R
