@@ -5,7 +5,7 @@ title:
 icon: ⛰️
 
 options:
-  preview: "{{ page.frontendUrl }}"
+  preview: '{{ page.frontendUrl }}'
 
 columns:
   - width: 1/1

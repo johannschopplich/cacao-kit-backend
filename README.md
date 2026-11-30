@@ -101,7 +101,7 @@ Kirby is not free software – you can try it as long as you need to, but [buy a
 
    ```yaml
    options:
-     preview: "{{ page.frontendUrl }}"
+     preview: '{{ page.frontendUrl }}'
    ```
 
 3. For custom fields, like those of the [about page](./site/blueprints/pages/about.yml), create a dedicated Nuxt page with its own query, as in [Add a KQL Query](https://github.com/johannschopplich/cacao-kit-frontend#add-a-kql-query)

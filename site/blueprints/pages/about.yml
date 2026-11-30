@@ -11,7 +11,7 @@ status:
 options:
   changeSlug: false
   delete: false
-  preview: "{{ page.frontendUrl }}"
+  preview: '{{ page.frontendUrl }}'
 
 tabs:
   content:
