@@ -23,6 +23,7 @@ return [
         'quality' => 80,
         'presets' => [
             'default' => ['format' => 'webp', 'quality' => 80],
+            'cover' => ['width' => 1200]
         ],
         'srcsets' => [
             'default' => [360, 720, 1024, 1280, 1536]
