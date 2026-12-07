@@ -43,7 +43,7 @@ Two field blueprints define the blocks that are available: the [`blocks` field](
 
 ## Development
 
-Requires PHP 8.2 to 8.5 and [Composer](https://getcomposer.org).
+Requires PHP 8.3 to 8.6 and [Composer](https://getcomposer.org).
 
 1. Create your `.env` from the example:
 
@@ -92,7 +92,7 @@ Kirby is not free software – you can try it as long as you need to, but [buy a
 4. Follow the [frontend block guide](https://github.com/johannschopplich/cacao-kit-frontend#add-a-new-block) to create the matching component
 
 > [!NOTE]
-> If the block contains a `files` field and you want to resolve image UUIDs to file objects, see the [`toResolvedBlocks()` field method guide](https://kirby.tools/docs/headless/usage/field-methods#toresolvedblocks).
+> If the block contains a `filepicker` field and you want to resolve image UUIDs to file objects, see the [`toResolvedBlocks()` field method guide](https://kirby.tools/docs/headless/usage/field-methods#toresolvedblocks).
 
 ### Add a Page Blueprint
 
