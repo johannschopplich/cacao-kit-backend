@@ -1,7 +1,7 @@
 label:
   en: Cover
   de: Vorschaubild
-type: files
+type: filepicker
 query: page.files.template(["image", "blocks/image"])
 uploads:
   template: image
