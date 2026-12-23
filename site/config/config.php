@@ -64,7 +64,7 @@ return [
 
     // See: https://kirby.tools/docs/headless/configuration/authentication
     'headless' => [
-        'token' => env('KIRBY_HEADLESS_API_TOKEN'),
+        'token' => env('KIRBY_HEADLESS_API_TOKEN', ''),
 
         'panel' => [
             // Preview URL for the Panel preview button.
